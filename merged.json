@@ -98,12 +98,12 @@
     ],
     "category": "Career AI & Automation",
     "stars": 0,
-    "pushed_at": "2026-09-06T17:37:54Z",
+    "pushed_at": "2027-01-01T09:27:42Z",
     "languages": {
-      "TypeScript": 538417,
-      "Python": 252667,
+      "TypeScript": 531546,
+      "Python": 263743,
+      "JavaScript": 18332,
       "CSS": 4562,
-      "JavaScript": 912,
       "HTML": 902,
       "Mako": 635,
       "Dockerfile": 223
